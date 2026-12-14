@@ -1,0 +1,14 @@
+# Env
+.venv/
+
+# WADs
+wads/*.wad
+
+# ViZDoom config
+_vizdoom.ini
+
+# Py cache
+__pycache__/
+*.py[cod]
+
+.DS_Store
